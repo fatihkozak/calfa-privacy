@@ -1,154 +1,153 @@
 <!doctype html>
 <html lang="tr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="author" content="Fatih Kozak" />
-    <title>calFa — Gizlilik Politikası &amp; Destek / Privacy Policy &amp; Support</title>
-    <style>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>cardFA — Gizlilik Politikası / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --accent: #085a3f;
+      --border: #e5e7eb;
+    }
+    @media (prefers-color-scheme: dark) {
       :root {
-        color-scheme: light dark;
-        --bg: #f4f5f7;
-        --card: #ffffff;
-        --text: #111827;
-        --muted: #4b5563;
-        --border: rgba(15, 23, 42, 0.1);
-        --brand: #0f5c34;
-        --chip: rgba(15, 92, 52, 0.08);
+        --bg: #0a0a0c;
+        --card: #16161a;
+        --text: #f9fafb;
+        --muted: #9ca3af;
+        --accent: #34d399;
+        --border: #27272a;
       }
-      @media (prefers-color-scheme: dark) {
-        :root {
-          --bg: #0b0d13;
-          --card: #151923;
-          --text: #f8fafc;
-          --muted: #94a3b8;
-          --border: rgba(255, 255, 255, 0.12);
-          --brand: #1b9957;
-          --chip: rgba(27, 153, 87, 0.14);
-        }
-      }
-      * { box-sizing: border-box; }
-      body {
-        margin: 0;
-        padding: 32px 16px 56px;
-        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
-        background: var(--bg);
-        color: var(--text);
-        line-height: 1.65;
-      }
-      main {
-        max-width: 720px;
-        margin: 0 auto;
-        background: var(--card);
-        border: 1px solid var(--border);
-        border-radius: 24px;
-        padding: 28px 24px;
-      }
-      h1 { margin: 0 0 6px; font-size: 24px; letter-spacing: -0.02em; }
-      h1 span { color: var(--brand); }
-      .meta { margin: 0 0 22px; font-size: 13px; color: var(--muted); }
-      h2 { margin: 22px 0 8px; font-size: 16px; }
-      p { margin: 0 0 12px; font-size: 14.5px; color: var(--muted); }
-      a { color: var(--brand); text-decoration: none; font-weight: 600; }
-      a:hover { text-decoration: underline; }
-      .cta {
-        display: inline-block;
-        padding: 10px 16px;
-        border-radius: 12px;
-        background: var(--chip);
-        color: var(--brand);
-        font-weight: 700;
-        font-size: 14px;
-      }
-      hr { border: 0; border-top: 1px solid var(--border); margin: 28px 0; }
-      footer { margin-top: 24px; font-size: 13px; color: var(--muted); }
-    </style>
-  </head>
-  <body>
-    <main>
-      <h1>cal<span>Fa</span> — Gizlilik Politikası</h1>
-      <p class="meta">Son güncelleme: 2026 · Geliştirici: Fatih Kozak · Bundle ID: com.calfa.app</p>
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+    }
+    .brand {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin: 0 0 6px;
+    }
+    .brand span { color: var(--accent); }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0 0 22px;
+    }
+    .lang-tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+    .lang-tabs button {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-tabs button.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    h2 { font-size: 16px; margin: 22px 0 6px; }
+    p { margin: 0 0 12px; font-size: 14.5px; color: var(--muted); }
+    a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    .hidden { display: none; }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1 class="brand">card<span>FA</span></h1>
+    <p class="meta">Gizlilik Politikası &amp; Privacy Policy · Son Güncelleme: 26 Aralık 2026 / Last Updated: December 26, 2026</p>
 
-      <h2>1. Kişisel Veri Toplama</h2>
-      <p>
-        calFa hiçbir kişisel veri, kimlik bilgisi, konum verisi, rehber, kamera/mikrofon erişimi,
-        kullanım analitiği veya reklam takip kimliği toplamaz, saklamaz ve üçüncü taraflarla paylaşmaz.
-      </p>
+    <div class="lang-tabs">
+      <button id="btn-tr" class="active" onclick="setLang('tr')">Türkçe</button>
+      <button id="btn-en" onclick="setLang('en')">English</button>
+    </div>
 
-      <h2>2. Tamamen Yerel ve Çevrimdışı Depolama</h2>
-      <p>
-        Tüm hesaplamalarınız, etiketli hesap şeridiniz, kredi/taksit hesaplarınız, tema tercihleriniz ve
-        özel KDV/indirim/marj kısayollarınız yalnızca kendi cihazınızın yerel depolama alanında tutulur
-        ve dış sunuculara gönderilmez.
-      </p>
+    <div id="content-tr">
+      <h2>1. Veriler Yalnızca Cihazında Saklanır</h2>
+      <p>cardFA; kredi kartı özetlerini, harcamalarını, taksitlerini, aboneliklerini ve bütçe hedeflerini yalnızca kendi cihazının yerel depolama alanında saklar. Hiçbir finansal kaydın, kart bilgin veya içe aktardığın PDF/CSV ekstre dosyan dış sunuculara gönderilmez.</p>
 
-      <h2>3. Uygulama İçi Satın Alımlar (calFa Pro)</h2>
-      <p>
-        calFa Pro abonelikleri ve ömür boyu satın alımlar doğrudan Apple App Store (StoreKit 2) üzerinden
-        işlenir. Geliştirici hiçbir ödeme kartı veya fatura bilginize erişmez.
-      </p>
+      <h2>2. Hesap, İzleme ve Reklam Yoktur</h2>
+      <p>Uygulama kullanıcı hesabı oluşturmanı istemez, üçüncü taraf reklam veya analitik takipçileri içermez ve kişisel verilerini hiçbir kurum ya da kişiyle paylaşmaz.</p>
 
-      <h2>4. Sorumluluk Bildirimi</h2>
-      <p>
-        KDV, indirim, kâr marjı, kredi/taksit (KKDF/BSMV dahil), bilimsel işlem ve birim dönüşüm sonuçları
-        standart matematiksel formüllere dayanır ve genel bilgilendirme amaçlıdır.
-      </p>
+      <h2>3. Güvenlik, Bildirimler ve Döviz Kurları</h2>
+      <p>PIN kilidi ve Face ID / Touch ID doğrulaması tamamen cihazının işletim sistemi güvenliği içinde çalışır; uygulama biyometrik verilerine erişemez. Ödeme hatırlatıcıları cihaz içi yerel bildirim olarak planlanır. Uygulama, açılışta ve sen yenilediğinde güncel döviz ve altın kurlarını internetten alır. Bu sırada finansal kayıtların gönderilmez; kur hizmetleri, her internet bağlantısında olduğu gibi IP adresini görebilir.</p>
 
-      <hr />
+      <h2>4. Uygulama İçi Satın Almalar</h2>
+      <p>Abonelik satın alma, yenileme ve geri yükleme işlemleri doğrudan App Store ödeme altyapısı üzerinden güvenli biçimde yürütülür. Ödeme veya kart bilgilerin geliştirici tarafından görülmez ve saklanmaz.</p>
 
-      <h1>cal<span>Fa</span> — Privacy Policy</h1>
-      <p class="meta">Last updated: 2026 · Developer: Fatih Kozak · Bundle ID: com.calfa.app</p>
+      <h2>5. Tam Veri Kontrolü ve Silme</h2>
+      <p>Uygulama içindeki Ayarlar bölümünden tüm verilerini istediğin zaman JSON dosyası olarak yedekleyebilir veya tek dokunuşla cihazından kalıcı olarak silebilirsin. Uygulamayı cihazından kaldırdığında yerel verilerin de silinir.</p>
 
-      <h2>1. No Personal Data Collection</h2>
-      <p>
-        calFa does not collect, store, track, or share any personal information, location data,
-        analytics, or advertising identifiers.
-      </p>
+      <h2>6. İletişim</h2>
+      <p>Gizlilik politikası veya uygulama ile ilgili her türlü soru ve talebin için geliştiriciyle doğrudan iletişime geçebilirsin:</p>
+      <p><strong>Fatih Kozak</strong> · <a href="mailto:fatih.kozak@icloud.com">fatih.kozak@icloud.com</a></p>
+    </div>
 
-      <h2>2. Local-Only Offline Storage</h2>
-      <p>
-        All calculations, tagged tape entries, loan schedules, appearance preferences, and custom
-        VAT/discount/margin shortcuts remain strictly on your device and are never transmitted to developer servers.
-      </p>
+    <div id="content-en" class="hidden">
+      <h2>1. 100% On-Device Storage</h2>
+      <p>cardFA stores your credit card summaries, transactions, installments, subscriptions, and budget goals strictly in local on-device storage. None of your financial records, card details, or imported PDF/CSV statements are ever uploaded to external servers.</p>
 
-      <h2>3. In-App Purchases (calFa Pro)</h2>
-      <p>
-        calFa Pro subscriptions and lifetime purchases are processed directly by Apple App Store (StoreKit 2).
-        The developer never has access to your payment or billing details.
-      </p>
+      <h2>2. Zero Accounts, Tracking, or Ads</h2>
+      <p>cardFA does not require account registration, contains no third-party advertising or analytics SDKs, and never sells or shares personal data with any third party.</p>
 
-      <hr />
+      <h2>3. Security, Notifications &amp; Exchange Rates</h2>
+      <p>PIN lock and Face ID / Touch ID operate exclusively within your device operating system; the app never accesses biometric data. Payment reminders are scheduled locally on your device. The app fetches current exchange and gold rates from the internet at launch and when you refresh them. Your financial records are not sent; as with any internet connection, the rate providers may see your IP address.</p>
 
-      <section id="support">
-        <h1>cal<span>Fa</span> — Destek / Support</h1>
-        <p class="meta">Sürüm 1.0.0 · Fatih Kozak</p>
-        <p>
-          <a class="cta" href="mailto:fatih.kozak@icloud.com?subject=calFa%20Destek">
-            İletişim / Contact: fatih.kozak@icloud.com
-          </a>
-        </p>
+      <h2>4. In-App Purchases</h2>
+      <p>Subscription purchases, renewals and restorations are processed securely through the App Store. Payment details are never visible to or stored by the developer.</p>
 
-        <h2>Satın Alımı Geri Yükleme &amp; Abonelik Yönetimi</h2>
-        <p>
-          Yeni cihazda Pro üyeliğinizi geri yüklemek için <strong>Ayarlar → calFa Pro → Geri Yükle</strong>
-          seçeneğine dokunun. Aboneliğinizi yönetmek veya iptal etmek için <strong>Ayarlar → Aboneliği Yönet</strong>
-          ya da iPhone <strong>Ayarlar → Apple Kimliğiniz → Abonelikler</strong> menüsünü kullanabilirsiniz.
-        </p>
+      <h2>5. Full Data Ownership &amp; Deletion</h2>
+      <p>You can export a complete JSON backup or permanently erase all locally stored data at any time from Settings. Uninstalling the app also removes all locally stored data from your device.</p>
 
-        <h2>Restore Purchases &amp; Manage Subscription</h2>
-        <p>
-          To restore calFa Pro on another device, open <strong>Settings → calFa Pro → Restore</strong>.
-          To manage or cancel your subscription anytime, tap <strong>Settings → Manage Subscription</strong>
-          or open iOS <strong>Settings → Apple Account → Subscriptions</strong>.
-        </p>
-      </section>
+      <h2>6. Contact</h2>
+      <p>For any questions or requests regarding this privacy policy or the application, please contact the developer directly:</p>
+      <p><strong>Fatih Kozak</strong> · <a href="mailto:fatih.kozak@icloud.com">fatih.kozak@icloud.com</a></p>
+    </div>
 
-      <footer>
-        © 2026 calFa · Fatih Kozak ·
-        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">
-          Apple Standard EULA
-        </a>
-      </footer>
-    </main>
-  </body>
+    <footer>© 2026 Fatih Kozak · cardFA</footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('content-tr').classList.toggle('hidden', lang !== 'tr');
+      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btn-tr').classList.toggle('active', lang === 'tr');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+  </script>
+</body>
 </html>
